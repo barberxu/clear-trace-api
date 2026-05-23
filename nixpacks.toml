@@ -1,0 +1,8 @@
+﻿[phases.setup]
+nixPkgs = ["ffmpeg", "ffprobe"]
+
+[phases.build]
+cmds = ["npm install"]
+
+[start]
+cmd = "npm start"
